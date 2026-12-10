@@ -1,0 +1,9 @@
+1. The program must accept a list of integers.
+
+2. The program must find and return the largest number.
+
+3. The program must handle an empty list without crashing.
+
+4. The program must display a clear result to the user.
+
+5. The solution should use a separate function for finding the maximum.
